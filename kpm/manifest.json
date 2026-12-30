@@ -1,0 +1,27 @@
+{
+  "manifest_version": 2,
+  "id": "leaf-reader",
+  "name": "Leaf OS by Benji",
+  "description": "Experimental Leaf OS releases for the Kindle Paperwhite 4.",
+  "packages": {
+    "leafos": {
+      "name": "Leaf OS",
+      "author": "Benji",
+      "description": "A quiet reader and library for Paperwhite 4. Requires existing KOReader in /mnt/us/koreader, working scriptlets and no device PIN. Experimental.",
+      "artifacts": [
+        {
+          "url": "packages/leafos/artifacts/leafos_0.4.0_kindlehf.kpkg",
+          "version": [
+            0,
+            4,
+            0
+          ],
+          "dependencies": [],
+          "supported_platforms": [
+            "kindlehf"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,10 +1,16 @@
 # Leaf OS
 
-A quiet, local-first reading app for the six-inch Kindle Paperwhite 4. Open **Leaf** from the Kindle library and pick up where you left off. One tap at the top brings back the reading controls. **Go home** returns to your own shelves.
+**Open your Kindle. Get back to your book.**
+
+Leaf OS is a free, open-source reading app for the six-inch Kindle Paperwhite 4. Open **Leaf** from the Kindle library and pick up where you left off. One tap at the top brings back the reading controls. **Go home** returns to your own shelves.
+
+**Requires a jailbroken Paperwhite 4, working scriptlets and KOReader.** You launch Leaf directly. Keep the `koreader/` folder on the device.
 
 **[Download Leaf 0.4.0 · Full install ZIP](https://raw.githubusercontent.com/webdude223/Kindle_Launcher_LeafOS/main/downloads/Leaf-0.4.0-Full.zip)** · [Installation guide](READ%20FIRST.txt) · [SHA-256](downloads/SHA256SUMS)
 
-Free and open source under the [GNU AGPL v3](LICENSE). This experimental build passed simulated display and input tests. Testing 0.4.0 on a physical Kindle is still pending.
+[Experimental KPM install](kpm/README.md) · [Leaf app license](LICENSE)
+
+This experimental build passed simulated display and input tests. Testing 0.4.0 on a physical Kindle is still pending.
 
 ![Leaf Home, library, reading stats, next volume, sleep settings and a fern illustration. Simulated Paperwhite 4 screens with sample books.](docs/Leaf-0.4.0-preview.png)
 
