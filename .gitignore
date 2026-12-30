@@ -1,0 +1,7 @@
+/leaf/state/
+/leaf/art/
+/leaf/session.log
+/documents/Leaf/
+*.sdr/
+.DS_Store
+._*

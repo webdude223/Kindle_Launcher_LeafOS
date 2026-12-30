@@ -1,0 +1,93 @@
+Leaf OS 0.4.0  /  Full Leaf application for Kindle Paperwhite 4
+
+This ZIP contains the Leaf launcher, reader, menus, fonts, icons and sleep
+art. You can install it without any earlier Leaf release or update ZIP.
+It uses your existing KOReader installation and working Kindle scriptlet
+support. Keep koreader where it is. Kindle firmware stays in place.
+
+INSTALL OR REPAIR FROM YOUR MAC
+
+1. Exit to Kindle Home before connecting USB. If Leaf is running, tap
+   the top of the page, then the chevron, then Return to Kindle.
+   Back up your existing leaf folder and documents/Leaf.sh to your Mac
+   if present. Keep your books in documents/Leaf.
+
+2. Open the unzipped package in Finder. On the Kindle, find the lowercase
+   leaf folder beside koreader. If leaf is missing, copy the entire leaf
+   folder from this package to the top of the Kindle drive.
+
+   If leaf already exists, open both leaf folders. Copy the CONTENTS
+   of the package's leaf folder into the existing Kindle leaf folder.
+   Replace matching app files. Never replace the outer leaf folder.
+   This preserves leaf/state (notes and progress) and leaf/art (photos).
+
+3. Open the package's documents folder. Copy ONLY Leaf.sh into the
+   Kindle's existing documents folder. Replace the same-named script
+   if prompted. Keep the documents folder and Leaf.sh.sdr intact.
+
+4. Eject and unplug the Kindle. Open Leaf from the Kindle library.
+   Settings > About Leaf should show Version 0.4.0.
+
+CHECK THE LOCATIONS
+
+   Kindle/leaf/launch.sh
+   Kindle/leaf/reader.lua
+   Kindle/leaf/panel.lua
+   Kindle/documents/Leaf.sh
+   Kindle/koreader/luajit       (already on your Kindle)
+
+If you see leaf/leaf/launch.sh, the app folder is nested one level too
+deep. If you see a folder called "Copy into leaf", it came from the old
+patch. Only the files in this full package are needed.
+
+BOOKS AND SAVED DATA
+
+For books, create documents/Leaf if missing, then copy a DRM-free EPUB
+into it. The names documents/Leaf, documents/Leaf.sh and documents/Leaf.sh.sdr
+refer to three separate items. The application itself goes in lowercase
+leaf beside koreader.
+
+Leaf creates leaf/state when it first runs. This download cannot recreate
+missing personal files. If you previously replaced leaf and lost your
+progress, restore the missing state folder from a backup before opening
+Leaf again. Back up any newer progress before restoring older data.
+
+This build has been tested with simulated hardware and input. The included
+launcher uses the existing 0.3.0 launch method, including its device checks.
+It requires the same scriptlet setup and does not support a Kindle PIN.
+Keep your PIN enabled if you use one. No boot or firmware changes are made.
+
+QUICK GUIDE
+
+• Resume book on launch is enabled by default. Exit to Kindle from a
+  book to reopen it next time. Choose Go home before you exit to stay on
+  Home next time. To always start at Home, turn off Resume book on launch
+  in Settings. Missing books or a failed automatic open return to Home.
+• Your books stay in documents/Leaf. Use the top drawer for USB transfer,
+  Rescan books and Return to Kindle. The USB instructions still apply.
+• Library > Genre uses the first useful subject or keyword available in
+  the book. Missing tags appear under No genre. Allow time after transfer
+  for the shelf to index. Leaf scans EPUB metadata up to 32 MiB in the
+  background. Opening a book can supply additional information.
+• If a series has no tags, a folder layout such as
+  documents/Leaf/Books/Mara Vale/The Relay/01 - The Last Signal.epub
+  supplies the author, series and order. Keep existing files in place.
+  Leaf associates notes, bookmarks and progress with each file path.
+• Turn forward once past the last page to finish. Leaf offers the next
+  numbered volume if present for the same author and series. Jumping to
+  the last page alone does not count as finishing. A missing volume is
+  never skipped. Back to last page reopens the completed book.
+• Home > Reading stats shows the week, month, year or all time. Swipe
+  or tap the arrows to review earlier periods. Local tracking starts
+  with this update. Time is estimated from active reading intervals,
+  capped at three minutes per stationary page. Rapid flicks, menus,
+  sleep and search are excluded. Read pages are estimated from new
+  forward turns, with repeated passages and jumps excluded. Finished
+  books are counted once per path. Time remaining uses your reading pace.
+• Settings > Sleep screen offers Book cover, Botanical art, Personal
+  image, Clock and Leaf logo. Keep your current cover or rotate through
+  Fern, Oak and Poppy. For your own artwork, create an art folder inside
+  lowercase leaf and put a portrait JPG or PNG there. Use images near
+  1072 × 1448 pixels for best results. Use the arrows to pin an image or
+  rotate on each sleep. Clock displays the time sleep began. Power and
+  swipe gestures are unchanged.

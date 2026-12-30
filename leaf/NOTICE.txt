@@ -1,0 +1,16 @@
+Leaf 0.4.0 for Kindle Paperwhite 4 — experimental frontend
+Code licensed under GNU AGPL version 3. See COPYING.
+This is an independent project. It has no official affiliation with Amazon or KOReader.
+
+The startup and launcher are modified from the work of KOReader contributors,
+revision efe768eaee61c6028456fdb847ee21bf310528a9, changed 2026-12-29.
+https://github.com/koreader/koreader/blob/efe768eaee61c6028456fdb847ee21bf310528a9/reader.lua
+https://github.com/koreader/koreader/blob/efe768eaee61c6028456fdb847ee21bf310528a9/platform/kindle/koreader.sh
+
+This source package includes the modified scripts and Leaf app. It uses the
+existing KOReader runtime. No runtime binaries or Kindle firmware are included.
+DM Sans and Lora have their own Open Font License notices under leaf/fonts.
+The fern, oak and poppy illustrations were created for Leaf.
+
+KOReader Kindle documentation
+https://github.com/koreader/koreader/wiki/Installation-on-Kindle-devices

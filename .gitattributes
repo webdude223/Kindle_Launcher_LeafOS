@@ -1,0 +1,6 @@
+*.sh text eol=lf
+*.lua text eol=lf
+*.ttf binary
+*.zip binary
+*.png binary
+*.kpkg binary
